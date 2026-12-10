@@ -1,48 +1,18 @@
-# GIS, Remote Sensing, Python and Machine Learning
+# Flood Susceptibility Mapping in Temuco, Chile
 
-Welcome to my research and programming repository.
+Python scripts for flood susceptibility mapping in Temuco, Araucanía Region, Chile, using Sentinel-1 and Sentinel-2 satellite-derived flood evidence (2018–2026), 15 flood-conditioning factors, and four modelling approaches: Random Forest (RF), XGBoost, 1D Convolutional Neural Network (CNN), and Frequency Ratio (FR).
 
-I am a GIS and Remote Sensing Specialist interested in geospatial analysis, satellite image processing, environmental risk assessment, and machine learning.
-
-## Research Interests
-
-- Geographic Information Systems (GIS)
-- Remote Sensing and Satellite Image Processing
-- Google Earth Engine (GEE)
-- Python for Geospatial Analysis
-- Machine Learning for Environmental Applications
-- Flood and Wildfire Mapping
-- Urban and Environmental Planning
-
-## Research Projects
-
-### 1. Flood Susceptibility Mapping in Temuco, Chile
-
-A research project investigating flood susceptibility in Temuco, Araucanía Region, Chile, using satellite-derived flood evidence, geospatial analysis, and machine learning.
-
-**Methods and models:**
-- Sentinel-1 and Sentinel-2
-- Random Forest
-- XGBoost
-- 1D Convolutional Neural Network (CNN)
-- Frequency Ratio (FR)
-- SHAP model interpretation
-- Spatial validation and robustness analysis
+Model interpretation includes SHAP analysis. Spatial comparisons include SENAPRED critical points and the JRC river flood hazard map.
 
 **Project status:** Manuscript in preparation.
 
-[Explore the Temuco Flood Susceptibility Project](Research_Projects/Temuco_Flood_Susceptibility/)
+The code is shared for research transparency. Input datasets are not included.
 
-## Tools and Technologies
+## 1. Research Workflow
 
-- **GIS:** ArcGIS, QGIS
-- **Remote Sensing:** Google Earth Engine, SNAP, ENVI
-- **Programming:** Python, R
-- **Machine Learning:** Scikit-learn, XGBoost
-- **Data Analysis:** NumPy, Pandas, Matplotlib
-
-## Contact
-
-**Bahman Mardani**
-
-Email: mardani.bahman222@gmail.com
+| Folder | Main scripts | Description |
+|---|---|---|
+| `01_data_preparation` | SENAPRED download and audit; Table 3 / Figure 5; Figure 8 | Flood inventory preparation, validation-point assessment, and conditioning-factor association analysis |
+| `02_modelling` | Table 5 | Random Forest and XGBoost hyperparameter optimization using spatial GroupKFold cross-validation |
+| `03_evaluation` | Figure 9; robustness analyses | Model evaluation, ROC-AUC analysis, block-bootstrap confidence intervals, and ablation experiments |
+| `04_maps_and_figures` | Figures 11, 13, 14 | Flood susceptibility maps, local case
